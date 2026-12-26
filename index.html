@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>memedota — голосовые команды для Dota 2</title>
+<meta name="description" content="Бесплатный лаунчер для Windows. Выбери героя, придумай слова и применяй способности голосом или быстрой печатью.">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="#"><img src="mark.svg" alt="">memedota</a><nav><a href="#app">Лаунчер</a><a href="#start">Установка</a><a href="#faq">Вопросы</a></nav><a class="small" href="https://github.com/sallaschaehn93-bit/memedota/releases/tag/v4.0.0">Релиз 4.0 &nbsp; →</a></div></header>
+<main>
+<section class="hero wrap">
+<div class="copy">
+<div class="tag"><span>✳</span> ЗИМНИЙ СЕЗОН &nbsp; / &nbsp; 4.0</div>
+<h1>Твой голос.<br><em>Твой скилл.</em></h1>
+<p>Скажи «огонь» или напечатай слово, и memedota нажмёт нужную клавишу в Dota 2. Придумай свои команды для каждого героя.</p>
+<div class="links"><a class="cta" href="https://github.com/sallaschaehn93-bit/memedota/releases/download/v4.0.0/memedota-win64.zip"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg> Скачать бесплатно</a>
+<a class="update" href="https://github.com/sallaschaehn93-bit/memedota/releases/download/v4.0.0/memedota-update.zip">Обновить →</a></div>
+<small>Windows 10 / 11 &nbsp; • &nbsp; x64 &nbsp; • &nbsp; ZIP, 93,4 МБ</small>
+</div>
+<div class="show" aria-label="Пример голосового управления">
+<div class="dial"><i></i><i></i><i></i></div>
+<div class="key"><div id="letter">Q</div></div>
+<div class="wave" id="wave"></div>
+<div class="spoken"><svg width="19" height="24" viewBox="0 0 20 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="2" width="8" height="13" rx="4"/><path d="M3 10v2a7 7 0 0014 0v-2m-7 9v4"/></svg><strong id="word">огонь</strong><span>→</span><kbd id="result">Q</kbd></div>
+<div class="examples" aria-label="Примеры команд"><button aria-pressed="true">Q</button><button>W</button><button>E</button><button>R</button></div>
+</div>
+</section>
+<section class="wrap block" id="app">
+<div class="tag">01 &nbsp; / &nbsp; ВНУТРИ ЛАУНЧЕРА</div>
+<h2>Слова выбираешь ты</h2>
+<div class="panel">
+<div class="feature-list">
+<button data-img="app" aria-pressed="true"><b>Несколько слов на скилл</b><span>«Свет» и «лечение» нажмут Q. Для применения на себя задай отдельное слово «спаси» на Alt + Q.</span></button>
+<button data-img="voice"><b>Обучение за три повтора</b><span>Запиши своё произношение. Лаунчер хранит голосовые шаблоны на твоём ПК. Интернет для распознавания не нужен.</span></button>
+<button data-img="heroes"><b>128 героев</b><span>Выбирай героя в сетке. Его слова и активные слоты сохраняются отдельно и возвращаются при следующем выборе.</span></button>
+</div>
+<div class="preview"><img id="shot" src="app.png" alt="Окно способностей memedota"></div>
+</div></section>
+<section class="wrap block" id="start"><div class="tag">02 &nbsp; / &nbsp; УСТАНОВКА</div><h2>До первой команды</h2>
+<div class="steps"><article><small>01</small><h3>Распакуй архив</h3><p>Выбери «Извлечь всё» и запусти memedota.exe. В полной сборке уже есть русская голосовая модель.</p></article><article><small>02</small><h3>Выбери героя</h3><p>Проверь клавиши и задай слова. Нажми «Обучить» на карточке, чтобы добавить незнакомое слово или команду с Alt.</p></article><article><small>03</small><h3>Попробуй в тренировке</h3><p>По умолчанию F8 включает микрофон, F9 запускает печать. Затем нажми «Включить в игре» и проверь всё в демо героя.</p></article></div></section>
+<section class="wrap block" id="faq"><div class="tag">03 &nbsp; / &nbsp; ПОМОЩЬ</div><h2>Вопросы</h2>
+<details><summary>Как обновиться с прошлой версии?</summary><p>Закрой приложение. Скачай обновление по ссылке «Обновить» и скопируй содержимое папки memedota из архива рядом со старым memedota.exe с заменой файлов.</p></details>
+<details><summary>Нужно ли держать кнопку голоса?</summary><p>В настройках есть два режима. При одном нажатии просто скажи слово. При удержании отпусти кнопку после слова или сделай паузу. В обоих случаях запись завершается автоматически.</p></details>
+<details><summary>Что нужно для применения на себя?</summary><p>Включи Smart Double Tap в Dota 2 и проверь, что Alt с выбранной клавишей срабатывает на этом герое. Доступность зависит от способности и игровых настроек.</p></details>
+<details><summary>Можно ли пользоваться в сетевых матчах?</summary><p>Лаунчер использует синтетические нажатия Windows. Совместимость с античитом и разрешение на использование в сетевых матчах не подтверждены. Используй тренировку и соблюдай правила игры.</p></details></section>
+</main><footer class="wrap"><a class="brand" href="#"><img src="mark.svg" alt="">memedota</a><small>Неофициальная утилита. Dota 2 принадлежит Valve Corporation.</small></footer>
+<script src="app.js"></script></body></html>
