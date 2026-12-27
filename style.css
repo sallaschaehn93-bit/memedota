@@ -66,3 +66,6 @@ footer{border-top:1px solid var(--line);gap:20px}
 @media(max-width:850px){
 nav{display:none}.hero,.panel,.steps{grid-template-columns:1fr}.hero{padding:54px 0 0}.show{height:min(110vw,485px)}.key{width:45%}.key div{font-size:min(23vw,120px)}.wave{gap:1px}.panel{gap:22px}.copy p{font-size:17px}.block{padding:50px 0}.links{gap:16px;flex-wrap:wrap}.cta{padding:15px;font-size:15px}.brand{font-size:21px}.small{padding:9px 13px}.feature-list button{padding:16px}footer{align-items:flex-start;flex-direction:column}.spoken{font-size:18px;padding:10px 15px}.steps{gap:12px}summary{font-size:18px}.copy h1{font-size:clamp(48px,12vw,76px)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none}}
+@media(prefers-reduced-motion:no-preference){
+#shot[src="hud.png"]{animation:hintEnter .36s ease-out both}
+@keyframes hintEnter{from{transform:translateY(-65%);opacity:0;filter:blur(8px)}to{transform:none;opacity:1;filter:none}}}
